@@ -400,6 +400,10 @@ i.x.w{background:var(--warn)}
 select.area{font:inherit;font-size:13px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;max-width:240px}
 .pagehead{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .gsearch{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+/* дробление, сравнение, срок, переключатель */
+.splitc,.cmpc{margin:12px 0;padding:14px 16px} .splitc h3,.cmpc h3{margin:0 0 8px;font-size:16px} .splitc h3 small,.cmpc h3 small{font-weight:400;color:var(--ink2)}
+.andt{display:block;margin:6px 0 10px;font-size:12.5px;color:var(--ink2)} .andt input{margin-right:6px}
+.dh .trm{margin:4px 0 8px;font-size:13px;line-height:1.4;color:var(--ink2)} .dh .trm.w{color:#8a5a00}
 </style><!-- metrika --><script>(function(w,d){"use strict";if(w.__analyticsChoice)return;w.__analyticsChoice=true;var id=115016045,key='metric-choice-v1:'+location.pathname.replace(/index\.html$/,''),on=false,tag=null,choice=null;function read(){try{return localStorage.getItem(key)}catch(e){return null}}function allowedURL(){return !location.hash.includes('=')&&!location.search&&!/[@%]|\d{7}/.test(location.pathname)}function start(){if(on||choice!=='yes'||!allowedURL())return;on=true;w.ym=w.ym||function(){(w.ym.a=w.ym.a||[]).push(arguments)};w.ym.l=Date.now();tag=d.createElement('script');tag.async=true;tag.referrerPolicy='no-referrer';tag.src='https://mc.yandex.ru/metrika/tag.js';d.head.appendChild(tag);w.ym(id,'init',{defer:true,trackLinks:false,accurateTrackBounce:false,webvisor:false,clickmap:false});w.ym(id,'hit',location.origin+location.pathname,{referer:''});}function stop(){if(!on)return;on=false;if(tag)tag.remove();if(w.ym&&Array.isArray(w.ym.a))w.ym.a.length=0;try{if(w.ym)w.ym(id,'destruct')}catch(e){}}w.metrikaGoal=function(name){if(on&&choice==='yes'&&allowedURL()&&name==='download')w.ym(id,'reachGoal','download')};d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a&&/^https?:$/.test(a.protocol)&&/\.(exe|msi|apk|dmg|zip)$/i.test(a.pathname))w.metrikaGoal('download');},true);function mount(){var host=d.createElement('div');host.id='analytics-choice';var root=host.attachShadow({mode:'open'});root.innerHTML=`<style>:host{all:initial}*{box-sizing:border-box}section,button,a{font:14px/1.45 system-ui,sans-serif}section{position:fixed;bottom:14px;left:14px;z-index:2147483645;width:min(410px,calc(100vw - 28px));max-height:80vh;overflow:auto;background:white;color:#1b2c37;border:1px solid #b8c5cc;border-radius:16px;box-shadow:0 6px 26px #14293825;padding:18px;text-align:left}h2{font:600 17px/1.35 system-ui,sans-serif;margin:0 0 7px}p{margin:0 0 14px}nav{display:flex;gap:6px;flex-wrap:wrap}button,a{color:#174c67;cursor:pointer}button{padding:8px 11px;background:#edf5fa;border:1px solid #a2bac5;border-radius:9px;font-weight:600}button:hover,button:focus-visible{background:#d7eaf3}#more,#close{background:transparent;text-decoration:underline;border:0}#settings{position:fixed;left:8px;bottom:8px;font-size:12px;padding:5px 9px;z-index:2147483644;color:#214355;background:#fff}@media(max-width:700px){#settings{bottom:92px;font-size:11px;padding:4px 8px}section{left:8px;bottom:8px;width:calc(100vw - 16px);max-height:44vh;padding:12px}h2{font-size:15px}p{margin-bottom:9px}}[hidden]{display:none!important}</style><button id="settings" hidden>Настройки аналитики</button><section role="region" aria-labelledby="heading"><h2 id="heading">Разрешить Яндекс Метрику?</h2><p>Считаем посещения, чтобы понимать, сколько людей открывает сайт. Решение можно изменить в настройках аналитики. Сайт работает и при отказе.</p><nav><button id="yes">Разрешить</button><button id="no">Отказаться</button><button id="more" aria-expanded="false">Подробнее</button></nav><div id="detail" hidden><h2>Настройки аналитики</h2><p>Если вы разрешите аналитику, Яндекс Метрика сможет использовать файлы cookie и получать данные о посещении, включая IP-адрес, сведения о браузере и устройстве. Вебвизор выключен. Выбор сохраняется в этом браузере. Отказ остановит дальнейшую отправку событий с этой страницы.</p><a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Яндекса</a><button id="close">Закрыть</button></div></section>`;d.body.appendChild(host);function el(sel){return root.querySelector(sel)}function details(show){el('#detail').hidden=!show;el('#more').setAttribute('aria-expanded',String(show))}function panel(show){el('section').hidden=!show;el('#settings').hidden=show;details(false)}function apply(v){choice=v==='yes'||v==='no'?v:null;panel(!choice);if(choice==='yes')start();else stop()}function choose(v){try{localStorage.setItem(key,v)}catch(e){try{localStorage.removeItem(key)}catch(ignored){}}apply(v);el('#settings').focus()}el('#yes').onclick=function(){choose('yes')};el('#no').onclick=function(){choose('no')};el('#more').onclick=function(){details(el('#detail').hidden)};el('#settings').onclick=function(){panel(true);details(true);el('#yes').focus()};el('#close').onclick=function(){panel(false);el('#settings').focus()};root.addEventListener('keydown',function(e){if(e.key==='Escape'){panel(false);el('#settings').focus()}});w.addEventListener('storage',function(e){if(e.key===key||e.key===null)apply(read())});w.addEventListener('pageshow',function(e){if(e.persisted)apply(read())});apply(read());}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',mount,{once:true});else mount()})(window,document);</script></head>
 <body data-dashboard-shell="overview-drill-v1"><div id="app"></div>
 <noscript><div class="noscript"><h1>Контроль закупок Ярославской области</h1><p>Для графиков и отборов включите скрипты в браузере.</p><p>Собрано 20.12.2026.</p></div></noscript>
@@ -713,16 +717,24 @@ function subjOk(k) {
   return subjW.every(w => k[21].includes(w.replace(/ё/g, 'е')));
 }
 /* общий поиск по любому слову: заказчик, поставщик, предмет, номер контракта (номера контрактов ИП не ищутся) */
-let srchQ = '', srchW = [];
+let srchQ = '', srchW = [], srchN = [];
 function searchOk(k) {
   const q = (S.x.s || '').toLowerCase().replace(/ё/g, 'е').trim();
-  if (q !== srchQ) { srchQ = q; srchW = q.split(/\s+/).filter(Boolean).map(w => (/\d/.test(w) || w.length < 5) ? w : stem(w)); }
-  if (!srchW.length) return true;
+  if (q !== srchQ) {
+    srchQ = q; srchW = []; srchN = [];
+    const re = /"([^"]+)"|(-?[^\s"]+)/g; let m;
+    while ((m = re.exec(q))) {
+      if (m[1]) srchW.push(m[1].trim());
+      else if (m[2][0] === '-' && m[2].length > 2) srchN.push(stem(m[2].slice(1)));
+      else if (m[2] !== '-') srchW.push((/\d/.test(m[2]) || m[2].length < 5) ? m[2] : stem(m[2]));
+    }
+  }
+  if (!srchW.length && !srchN.length) return true;
   if (k[22] === undefined) {
     const ip = /^ИП-\d+/.test(D.пост[k[1]][0]);
     k[22] = (D.зак[k[0]][0] + ' ' + D.пост[k[1]][0] + ' ' + (k[18] || '') + ' ' + (k[19] >= 0 ? D.места[k[19]] : '') + ' ' + (ip ? '' : k[7])).toLowerCase().replace(/ё/g, 'е');
   }
-  return srchW.every(w => k[22].includes(w));
+  return srchW.every(w => k[22].includes(w)) && !srchN.some(w => k[22].includes(w));
 }
 /* территория контракта: район или город из места исполнения, иначе по названию заказчика */
 const NM_RX = '[А-ЯЁ][а-яё]+(?:-[А-ЯЁа-яё][а-яё]+)*';
@@ -751,6 +763,7 @@ function pass(k, except) {
   if (S.x.t && !subjOk(k)) return false;
   if (S.x.s && !searchOk(k)) return false;
   if (S.x.area && areaOf(k) !== S.x.area) return false;
+  if (S.x.spl && (k[0] + '|' + k[1] + '|' + k[8]) !== S.x.spl) return false;
   if (S.x.мн && nbits(k) < +S.x.мн) return false;
   for (const d in DIM) {
     if (d === except) continue;
@@ -758,8 +771,8 @@ function pass(k, except) {
     if (s.size && !s.has(DIM[d](k))) return false;
   }
   if (except !== 'сигнал' && S.f.сигнал.size) {
-    let ok = false;
-    for (const b of S.f.сигнал) if (k[6] >> b & 1) { ok = true; break; }
+    let ok = !!S.x.and;
+    for (const b of S.f.сигнал) { const has = k[6] >> b & 1; if (S.x.and ? !has : has) { ok = !S.x.and; break; } }
     if (!ok) return false;
   }
   return true;
@@ -798,7 +811,7 @@ const MODEL = {
   dims: [['мес', 'Месяц подписания'], ['зак', 'Заказчик'], ['пост', 'Поставщик'], ['способ', 'Способ закупки'], ['статус', 'Статус'], ['сигнал', 'Сигнал'], ['размер', 'Размер контракта']],
   label,
   presets: [[y0 + '-' + (NM - 1), lastYear + ' год'], [Math.max(0, NM - 6) + '-' + (NM - 1), 'Последние 6 месяцев']],
-  resetKeys: ['q', 'row', 'v', 't', 'мн', 's', 'area', 'sort', 'dir'],
+  resetKeys: ['q', 'row', 'v', 't', 'мн', 's', 'area', 'sort', 'dir', 'and', 'spl'],
 };
 </script>
 <script>/* Экраны панели «Контроль закупок Ярославской области»: обзор из семи связанных блоков и четыре вида провала:
@@ -950,7 +963,7 @@ function concentration(n = 12) {
 function overview() {
   const rs = rows(), t = total(rs), tm = textMain();
   const epShare = t.s ? t.ep / t.s : 0, wo = t.pen ? t.wo / t.pen : 0;
-  const gs = `<div class="gsearch"><input class="q wideq" data-x="s" value="${esc(S.x.s || '')}" placeholder="Найти по любому слову: заказчик, поставщик, предмет закупки, улица, номер контракта" aria-label="Поиск по данным">${areaSel()}${S.x.s ? `<a class="btn go" data-a="dive" data-v="rows">Показать контракты (${nf(rs.length, 0)}) ⤢</a><a class="btn" data-a="set" data-v="s=">Сбросить поиск</a><span class="hint1">${rs.length ? nf(t.n, 0) + ' контр. на ' + money(t.s) + ' руб.; цифры и графики ниже пересчитаны по поиску' : 'Ничего не найдено. Ищем по заказчику, поставщику, предмету закупки, месту исполнения (улица, город) и номеру контракта. Предмет известен только у половины контрактов, место исполнения - у большинства. Попробуйте другую форму слова или часть названия.'}</span>` : '<span class="hint1">например: школа, дорога, ремонт, название улицы, номер контракта</span>'} <a class="btn" data-a="page" data-v="guide">Как устроены госзакупки</a></div>`;
+  const gs = `<div class="gsearch"><input class="q wideq" data-x="s" value="${esc(S.x.s || '')}" placeholder="Найти по любому слову: заказчик, поставщик, предмет закупки, улица, номер контракта" aria-label="Поиск по данным">${areaSel()}${S.x.s ? `<a class="btn go" data-a="dive" data-v="rows">Показать контракты (${nf(rs.length, 0)}) ⤢</a><a class="btn" data-a="set" data-v="s=">Сбросить поиск</a><span class="hint1">${rs.length ? nf(t.n, 0) + ' контр. на ' + money(t.s) + ' руб.; цифры и графики ниже пересчитаны по поиску' : 'Ничего не найдено. Ищем по заказчику, поставщику, предмету закупки, месту исполнения (улица, город) и номеру контракта. Предмет известен только у половины контрактов, место исполнения - у большинства. Попробуйте другую форму слова или часть названия.'}</span>` : '<span class="hint1">например: школа, дорога, название улицы. Фраза в кавычках ищется целиком, слово с минусом исключается: ремонт -кровли</span>'} <a class="btn" data-a="page" data-v="guide">Как устроены госзакупки</a></div>`;
   return `${gs}<div class="kpis">
     <div class="kclick" data-a="dive" data-v="rows" role="button" tabindex="0" title="Открыть список контрактов">${kpi('Контракты', money(t.s), nf(t.n, 0) + ' шт. · ' + nf(t.cust.size, 0) + ' заказч. · ' + nf(t.sup.size, 0) + ' поставщ.')}</div>
     <div class="kclick" data-a="dive" data-v="rows:sig=0" role="button" tabindex="0" title="Открыть расторгнутые контракты">${kpi('Расторгнуто', nf(t.nterm, 0), t.nterm ? money(t.termS) + ' · по соглашению ' + nf(t.nterm - t.uni, 0) + ' · отказ заказчика ' + nf(t.uni, 0) : 'нет под текущие отборы', '', 'Контракты, по которым в реестре есть сведения о расторжении. Большинство расторгается по соглашению сторон')}</div>
@@ -1019,9 +1032,18 @@ function orgDrawer(v) {
     <div class="card tablecard"><h3>Контракты с сигналами <small>последние по дате</small></h3>${contractTable(rs.filter(k => k[6]), 8, { compact: true })}</div>
     ${sel.size ? `<p class="hint"><a class="btn" data-a="dive" data-v="rows">Показать все ${nf(t.n, 0)} контр. ⤢</a></p>` : ''}`;
 }
+function compareCard() {
+  if (S.f.зак.size !== 2) return '';
+  const part = z => { const rs = D.к.filter(k => k[0] === z && pass(k, 'зак')); const t = total(rs); const ep = rs.filter(k => isEP(k)).reduce((s, k) => s + k[2], 0);
+    return { z, n: rs.length, s: t.s, sig: rs.filter(k => nbits(k)).length, pen: rs.reduce((s, k) => s + k[11], 0), ep }; };
+  const a = [...S.f.зак].map(part), row = (t, f) => `<tr><td>${t}</td>${a.map(x => `<td class="n">${f(x)}</td>`).join('')}</tr>`;
+  return `<section class="card cmpc"><h3>Сравнение двух заказчиков <small>по текущим отборам</small></h3><table class="tb"><thead><tr><th></th>${a.map(x => `<th class="n">${esc(cut(D.зак[x.z][0], 42))}</th>`).join('')}</tr></thead><tbody>
+    ${row('Контрактов', x => nf(x.n, 0))}${row('Сумма контрактов', x => money(x.s) + ' руб.')}${row('С сигналами', x => x.n ? nf(x.sig, 0) + ' (' + pct(x.sig / x.n) + ')' : '-')}${row('Пени начислены', x => money(x.pen) + ' руб.')}${row('Доля суммы без торгов', x => x.s ? pct(x.ep / x.s) : '-')}</tbody></table>
+    <p class="hint1">Обе организации выбраны вместе, поэтому цифры слева в целом показывают их общую выборку, а здесь они разделены.</p></section>`;
+}
 function tablePage() {
   const v = view();
-  return `<div class="pagehead"><div class="seg">${VIEWS.map(x => `<a class="${x[0] === v ? 'on' : ''}" data-a="view" data-v="${x[0]}">${x[1]}</a>`).join('')}</div>
+  return `${compareCard()}<div class="pagehead"><div class="seg">${VIEWS.map(x => `<a class="${x[0] === v ? 'on' : ''}" data-a="view" data-v="${x[0]}">${x[1]}</a>`).join('')}</div>
     <input class="q" data-x="q" value="${esc(S.x.q || '')}" placeholder="Найти организацию">
     <span class="hint1">Строка открывает расшифровку справа, ▸ раскрывает контрагентов, заголовок месяца отбирает месяц.</span></div>
   <div class="tlay"><div class="mwrap card">${orgMatrix(v)}
@@ -1060,12 +1082,23 @@ function contractTable(rs, n = 100, o = {}) {
   const th = (key, text, cls) => `<th class="${cls || ''} srt" data-sort="${key}" title="Сортировать">${text}${sk === key ? (dir > 0 ? ' ▲' : ' ▼') : ''}</th>`;
   return `<table class="tb ctab"><thead><tr>${o.compact ? '<th>Подписан</th>' : th('d', 'Подписан')}<th>Заказчик и предмет</th><th>Поставщик</th>${o.compact ? '<th class="n">Цена, руб.</th>' : th('p', 'Цена, руб.', 'n')}${o.compact ? '' : th('o', 'Оплачено, руб.', 'n') + th('n', 'Пени, руб.', 'n') + th('e', 'Срок до') + '<th>Сигналы</th>'}</tr></thead><tbody>` + list.map(k => `<tr class="${cur === k[7] ? 'on' : ''}" ${o.compact ? `data-a="dive" data-v="rows:${esc(k[7])}"` : `data-a="set" data-v="row=${esc(k[7])}"`}><td class="nw">${docLink(k)}${o.compact || isIp(k) ? '' : `<div class="rn">№ ${esc(k[7].slice(-8))}</div>`}</td><td>${esc(cut(D.зак[k[0]][0], o.compact ? 34 : 44))}${k[18] && !o.compact ? `<div class="subj" title="${esc(k[18])}">${esc(cut(k[18], 90))}</div>` : ''}${o.compact ? '' : hitLine(k)}</td><td>${esc(cut(D.пост[k[1]][0], o.compact ? 30 : 40))}${o.compact ? '' : `<div class="subj">${esc(cut(D.способы[k[4]], 36))}</div>`}</td><td class="n">${nf(k[2], 0)}</td>${o.compact ? '' : `<td class="n">${k[9] ? nf(k[9], 0) : ''}</td><td class="n">${k[11] ? nf(k[11], 0) : ''}</td><td class="nw">${k[14] ? docDate(k[14]) : ''}</td><td>${tagsOf(k, 4)}${nbits(k) > 4 ? '<span class="tag">+' + (nbits(k) - 4) + '</span>' : ''}</td>`}</tr>`).join('') + `</tbody></table>${rs.length > n ? `<div class="more">Показаны первые ${n} из ${nf(rs.length, 0)} (порядок задаёт сортировка по заголовку колонки). Остальные - в выгрузке «Скачать таблицу» или после уточнения отбора.</div>` : ''}`;
 }
+/* коротко про срок: «сделали ли в срок» по данным реестра, без вердикта о причинах */
+function termLine(k) {
+  const st = D.статусы[k[5]], end = k[14] ? docDate(k[14]) : '';
+  const f = k[20] >= 0 ? D.факты[k[20]] : null, ch = f && f.ци ? `, изменений контракта: ${f.ци}` : '';
+  let text, cls = 'trm';
+  if (/расторг/i.test(st)) text = `Расторгнут${k[15] ? ' ' + docDate(k[15]) : ''}; срок по контракту был ${end || 'не указан'}${ch}`;
+  else if (bits(k).includes(6)) { text = `Срок по реестру истёк ${end}, контракт всё ещё числится «${st}»${ch}. Это не доказывает просрочку: акты и допсоглашения смотрите по ссылке ниже.`; cls += ' w'; }
+  else if (st === 'Исполнение') text = `В исполнении, срок по реестру ${end || 'не указан'}${ch}`;
+  else text = `${st}${end ? ', срок по реестру ' + end : ''}${ch}`;
+  return `<p class="${cls}">${esc(text)}</p>`;
+}
 function contractDrawer() {
   const reg = S.x.row, k = reg && D.к.find(x => x[7] === reg);
   if (!k) return `<div class="dh"><small>Чек-лист</small><h2>Выберите контракт</h2><span>Щёлкните строку таблицы: справа появятся сигналы, что проверить и обычные объяснения</span></div>
     <div class="card"><h3>Какие сигналы бывают</h3>${D.сигналы.map((s, b) => `<details class="ckd"><summary><i class="x"></i><b>${esc(s)}</b></summary><p><span class="lab">Что проверить</span> ${esc(CHECK[b][1])}</p><p class="norm"><span class="lab">Возможное объяснение</span> ${esc(CHECK[b][2])}</p></details>`).join('')}</div>`;
   const p = D.пост[k[1]];
-  return `<div class="dcol"><div class="dh"><small>${isIp(k) ? 'Контракт' : 'Контракт № ' + esc(k[7])}</small><h2>${rub(k[2])}</h2>${k[18] ? `<p class="subjd">${esc(k[18])}</p>` : ''}${k[19] >= 0 ? (D.места[k[19]].length > 180 ? `<details class="plc"><summary>Место исполнения: ${esc(D.места[k[19]].slice(0, 110))}… <u>показать всё</u></summary><p class="subjd">${esc(D.места[k[19]])}</p></details>` : `<p class="subjd">Место исполнения: ${esc(D.места[k[19]])}</p>`) : ''}${k[20] >= 0 ? appxBlock(D.факты[k[20]], k) : ''}${k[18] && /лот\s*№?\s*\d/i.test(k[18]) && !(k[20] >= 0 && D.факты[k[20]].о && (D.факты[k[20]].о.length > 1 || D.факты[k[20]].п)) ? '<p class="apx-n">Цена относится ко всему лоту: в него могут входить несколько улиц и объектов, а не один адрес.</p>' : ''}<span>${esc(D.способы[k[4]])} · ${esc(D.статусы[k[5]])}</span><a data-a="set" data-v="row=">снять выбор</a></div>
+  return `<div class="dcol"><div class="dh"><small>${isIp(k) ? 'Контракт' : 'Контракт № ' + esc(k[7])}</small><h2>${rub(k[2])}</h2>${termLine(k)}${k[18] ? `<p class="subjd">${esc(k[18])}</p>` : ''}${k[19] >= 0 ? (D.места[k[19]].length > 180 ? `<details class="plc"><summary>Место исполнения: ${esc(D.места[k[19]].slice(0, 110))}… <u>показать всё</u></summary><p class="subjd">${esc(D.места[k[19]])}</p></details>` : `<p class="subjd">Место исполнения: ${esc(D.места[k[19]])}</p>`) : ''}${k[20] >= 0 ? appxBlock(D.факты[k[20]], k) : ''}${k[18] && /лот\s*№?\s*\d/i.test(k[18]) && !(k[20] >= 0 && D.факты[k[20]].о && (D.факты[k[20]].о.length > 1 || D.факты[k[20]].п)) ? '<p class="apx-n">Цена относится ко всему лоту: в него могут входить несколько улиц и объектов, а не один адрес.</p>' : ''}<span>${esc(D.способы[k[4]])} · ${esc(D.статусы[k[5]])}</span><a data-a="set" data-v="row=">снять выбор</a></div>
     <div class="who"><div><small>Заказчик</small><a data-f="зак:${k[0]}">${esc(D.зак[k[0]][0])}</a></div><div><small>Поставщик</small><a data-f="пост:${k[1]}">${esc(p[0])}</a>${p[1] ? `<span class="hint"> ИНН ${esc(p[1])} · </span>` : ''}</div></div>
     <div class="k2">${kpi('Оплачено', k[9] ? money(k[9]) : '-', k[2] ? pct(k[9] / k[2]) + ' цены' : '')}${kpi('Принято по актам', k[10] ? money(k[10]) : '-', k[9] && k[10] ? 'разница ' + money(k[9] - k[10]) : '')}</div>
     <div class="k2">${kpi('Подписан', docDate(k[8]), 'до ' + docDate(k[14]))}${kpi('Пени / списано', k[11] ? money(k[11]) : '-', k[12] ? 'списано ' + money(k[12]) : '')}</div>
@@ -1077,7 +1110,7 @@ function rowsPage() {
   let rs = rows();
   if (q) rs = rs.filter(k => D.зак[k[0]][0].toLowerCase().includes(q) || (k[18] || '').toLowerCase().includes(q) || D.пост[k[1]][0].toLowerCase().includes(q) || (!isIp(k) && k[7].includes(q)));
   const t = total(rs); LAST_RS = rs;
-  return `<div class="pagehead"><input class="q wideq" data-x="q" value="${esc(S.x.q || '')}" placeholder="Заказчик, поставщик, предмет или номер контракта">${areaSel()}<span class="hint1">${nf(t.n, 0)} контр. на ${money(t.s)} руб.; сортировка - щелчок по заголовку колонки</span><a class="btn" data-csv="1">Скачать таблицу (CSV)</a></div>
+  return `<div class="pagehead"><input class="q wideq" data-x="q" value="${esc(S.x.q || '')}" placeholder="Заказчик, поставщик, предмет или номер контракта">${areaSel()}<span class="hint1">${nf(t.n, 0)} контр. на ${money(t.s)} руб.; сортировка - щелчок по заголовку колонки</span><a class="btn" data-csv="1">Скачать таблицу (CSV)</a><a class="btn" data-copy="1">Скопировать ссылку на этот отбор</a></div>
   <div class="tlay${S.x.row ? ' sel' : ''}"><div class="mwrap card tablecard big">${contractTable(rs, 200)}</div><aside class="drawer${S.x.row ? ' two' : ''}">${contractDrawer()}</aside></div>`;
 }
 
@@ -1179,6 +1212,15 @@ function guidePage() {
     <p>Любой щелчок ведёт к списку контрактов: столбик месяца, способ закупки, организация, линия связи, плитка показателя. Справа открывается карточка контракта. Вверху есть поиск по любому слову: заказчик, поставщик, предмет, улица, номер контракта.</p></section>`;
 }
 
+/* несколько контрактов одного заказчика с одним поставщиком в один день: повод посмотреть, не раздроблена ли закупка */
+function splitSection() {
+  const m = new Map();
+  rows().forEach(k => { if (isIp(k)) return; const key = k[0] + '|' + k[1] + '|' + k[8]; let g = m.get(key); if (!g) m.set(key, g = { key, z: k[0], p: k[1], d: k[8], n: 0, s: 0 }); g.n++; g.s += k[2]; });
+  const list = [...m.values()].filter(g => g.n >= 3).sort((a, b) => b.n - a.n || b.s - a.s);
+  return `<section class="card splitc"><h3>Много контрактов за один день у одного поставщика <small>${nf(list.length, 0)} групп</small></h3>
+    <p class="hint1">Три и больше контракта одного заказчика с одним поставщиком, подписанных в один день. Закон ограничивает дробление закупки ради ухода от торгов (сверьте по тексту закона), но чаще это обычные повторяющиеся закупки: лекарства, продукты, ремонт по заявкам. Это повод посмотреть документы, а не вывод.</p>
+    ${list.length ? `<table class="tb"><thead><tr><th>Заказчик</th><th>Поставщик</th><th>Дата</th><th class="n">Контрактов</th><th class="n">Сумма</th><th></th></tr></thead><tbody>${list.slice(0, 15).map(g => `<tr><td>${esc(cut(D.зак[g.z][0], 50))}</td><td>${esc(cut(D.пост[g.p][0], 38))}</td><td class="nw">${docDate(g.d)}</td><td class="n">${g.n}</td><td class="n">${money(g.s)}</td><td><a class="btn" data-a="dive" data-v="rows:split=${esc(g.key)}">Показать</a></td></tr>`).join('')}</tbody></table>${list.length > 15 ? `<div class="more">Показаны 15 крупнейших по числу контрактов из ${nf(list.length, 0)}.</div>` : ''}` : '<div class="empty">Под текущие отборы таких групп нет</div>'}</section>`;
+}
 function sigPage() {
   const g = group('сигнал', null), sel = S.f['сигнал'];
   return `<div class="pagehead"><span class="hint1">Сигнал - повод открыть документы, а не вывод о нарушении. Цифры считаются по текущим отборам слева.</span></div>
@@ -1190,22 +1232,23 @@ function sigPage() {
       <p><span class="lab">Что проверить</span> ${esc(CHECK[b][1])}</p>
       <p class="norm"><span class="lab">Возможное объяснение</span> ${esc(CHECK[b][2])}</p>
       <div class="sga"><a class="btn" data-f="сигнал:${b}">${on ? 'Снять отбор' : 'Отобрать'}</a><a class="btn" data-a="dive" data-v="rows:sig=${b}">Показать контракты ⤢</a></div></section>`;
-  }).join('')}</div>`;
+  }).join('')}</div>${splitSection()}`;
 }
 
 Object.assign(MODEL, {
-  pane: () => `<div class="subjq"><label>Предмет закупки</label><input class="q" data-x="t" value="${esc(S.x.t || '')}" placeholder="например: детская площадка" autocomplete="off"><small class="hint1">Предмет известен у ${pct(D.к.filter(k => k[18]).length / D.к.length)} контрактов: у остальных в реестре нет связанного извещения. Поиск идёт по словам, окончания не важны.</small></div>` + slicer('Сигнал', 'сигнал', D.сигналы.map((s, i) => [i, s])) + slicer('Способ закупки', 'способ', D.способы.map((s, i) => [i, s])) +
+  pane: () => `<div class="subjq"><label>Предмет закупки</label><input class="q" data-x="t" value="${esc(S.x.t || '')}" placeholder="например: детская площадка" autocomplete="off"><small class="hint1">Предмет известен у ${pct(D.к.filter(k => k[18]).length / D.к.length)} контрактов: у остальных в реестре нет связанного извещения. Поиск идёт по словам, окончания не важны.</small></div>` + slicer('Сигнал', 'сигнал', D.сигналы.map((s, i) => [i, s])) + (S.f.сигнал.size > 1 ? `<label class="andt"><input type="checkbox" data-and ${S.x.and ? 'checked' : ''}> нужны все выбранные сигналы сразу</label>` : '') + slicer('Способ закупки', 'способ', D.способы.map((s, i) => [i, s])) +
     slicer('Статус контракта', 'статус', D.статусы.map((s, i) => [i, s])) + slicer('Размер контракта', 'размер', D.размеры.map((s, i) => [i, s])),
   source: sourceLine,
   onDive: (p, arg) => {
     if (p === 'table') { S.x.v = arg; S.x.q = ''; }
     if (p === 'rows' && arg && arg.startsWith('pair=')) { const [z, q] = arg.slice(5).split(',').map(Number); S.f.зак.clear(); S.f.пост.clear(); S.f.зак.add(z); S.f.пост.add(q); S.x.row = ''; }
     else if (p === 'rows' && arg && arg.startsWith('sig=')) { S.f.сигнал.clear(); S.f.сигнал.add(+arg.slice(4)); S.x.row = ''; }
+    else if (p === 'rows' && arg && arg.startsWith('split=')) { S.x.spl = arg.slice(6); S.x.row = ''; }
     else if (p === 'rows' && arg === 'ep') { S.f.способ.clear(); [2, 3, 4, 5].forEach(x => S.f.способ.add(x)); S.x.row = ''; }
     else if (p === 'rows' && arg && arg.startsWith('multi=')) { S.x.мн = arg.slice(6); S.x.row = ''; }
     else if (p === 'rows' && arg) S.x.row = arg;
   },
-  chips: () => (S.x.area ? [`<span class="chip">Территория: ${esc(S.x.area)}<a data-a="set" data-v="area=" title="Снять">×</a></span>`] : []).concat(S.x.s ? [`<span class="chip">Поиск: ${esc(S.x.s)}<a data-a="set" data-v="s=" title="Снять">×</a></span>`] : []).concat(S.x.мн ? [`<span class="chip">Сигналов не меньше ${esc(S.x.мн)}<a data-a="set" data-v="мн=" title="Снять">×</a></span>`] : []).concat(((DIMS.some(d => S.f[d].size) || S.x.s || S.m0 !== 0 || S.m1 !== NM - 1) && S.page !== 'rows') ? [`<a class="btn go" data-a="dive" data-v="rows">Показать контракты (${nf(rows().length, 0)}) ⤢</a>`] : []).concat(S.x.t ? [`<span class="chip">Предмет: ${esc(S.x.t)}<a data-a="set" data-v="t=" title="Снять">×</a></span>`] : []).concat(S.x.row ? [`<span class="chip">Контракт ${esc(S.x.row.slice(-9))}<a data-a="set" data-v="row=" title="Снять">×</a></span>`] : []),
+  chips: () => (S.x.spl ? [`<span class="chip">Одна дата подписания: группа контрактов<a data-a="set" data-v="spl=" title="Снять">×</a></span>`] : []).concat(S.x.and && S.f.сигнал.size > 1 ? ['<span class="chip">Сигналы: все сразу</span>'] : []).concat(S.x.area ? [`<span class="chip">Территория: ${esc(S.x.area)}<a data-a="set" data-v="area=" title="Снять">×</a></span>`] : []).concat(S.x.s ? [`<span class="chip">Поиск: ${esc(S.x.s)}<a data-a="set" data-v="s=" title="Снять">×</a></span>`] : []).concat(S.x.мн ? [`<span class="chip">Сигналов не меньше ${esc(S.x.мн)}<a data-a="set" data-v="мн=" title="Снять">×</a></span>`] : []).concat(((DIMS.some(d => S.f[d].size) || S.x.s || S.m0 !== 0 || S.m1 !== NM - 1) && S.page !== 'rows') ? [`<a class="btn go" data-a="dive" data-v="rows">Показать контракты (${nf(rows().length, 0)}) ⤢</a>`] : []).concat(S.x.t ? [`<span class="chip">Предмет: ${esc(S.x.t)}<a data-a="set" data-v="t=" title="Снять">×</a></span>`] : []).concat(S.x.row ? [`<span class="chip">Контракт ${esc(S.x.row.slice(-9))}<a data-a="set" data-v="row=" title="Снять">×</a></span>`] : []),
   keepScroll: ['.mwrap', '.drawer'],
   views: [
     { id: '', name: 'Обзор', draw: overview },
@@ -1218,11 +1261,16 @@ Object.assign(MODEL, {
 });
 start(MODEL);
 /* территория, сортировка, выгрузка */
-document.addEventListener('change', e => { if (e.target.matches && e.target.matches('select[data-area]')) { S.x.area = e.target.value; S.x.row = ''; redraw(); } });
+document.addEventListener('change', e => {
+  if (e.target.matches && e.target.matches('select[data-area]')) { S.x.area = e.target.value; S.x.row = ''; redraw(); }
+  if (e.target.matches && e.target.matches('input[data-and]')) { S.x.and = e.target.checked ? '1' : ''; redraw(); }
+});
 document.addEventListener('click', e => {
   const th = e.target.closest && e.target.closest('th[data-sort]');
   if (th) { const k = th.dataset.sort; S.x.dir = S.x.sort === k && S.x.dir === 'desc' ? 'asc' : 'desc'; S.x.sort = k; redraw(); return; }
   if (e.target.closest && e.target.closest('[data-csv]')) csvDownload();
+  const cp = e.target.closest && e.target.closest('[data-copy]');
+  if (cp) { try { navigator.clipboard.writeText(location.href); const w = cp.textContent; cp.textContent = 'Ссылка скопирована'; setTimeout(() => { cp.textContent = w; }, 1800); } catch (err) { prompt('Скопируйте ссылку', location.href); } }
 });
 /* Enter в общем поиске открывает список контрактов */
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-x="s"]')) { S.x.s = e.target.value; ACT.dive('rows'); } });
